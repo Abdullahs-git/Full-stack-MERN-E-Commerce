@@ -1,0 +1,136 @@
+/* Product Details Section */
+.product-details {
+  margin-top: 80px !important;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Product Image */
+.product-details img {
+  border-radius: 10px;
+  object-fit: cover;
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.product-details img:hover {
+  transform: scale(1.05);
+}
+
+/* Product Info */
+.product-details-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.product-details-info h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+.product-details-info h6 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 15px !important;
+}
+
+/* Add to Cart Button */
+.btn-secondary {
+  background: #28a745;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn-secondary:hover {
+  background: #218838;
+}
+
+/* Similar Products Section */
+.similar-products {
+  margin-top: 50px;
+}
+
+.similar-products h4 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Card Styling */
+.similar-products .card {
+  background-color: rgba(128, 128, 128, 0.1);
+  width: 18rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.similar-products .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Image */
+.similar-products .card-img-top {
+  height: 250px !important;
+  object-fit: cover;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.similar-products .card img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Card Name and Price */
+.similar-products .card-name-price {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Product Price */
+.similar-products .card-price {
+  color: green;
+  font-weight: bold;
+}
+
+/* Card Button */
+.similar-products button {
+  border: none;
+  width: 100%;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  transition: background 0.3s ease-in-out;
+}
+
+.similar-products button:hover {
+  background: #0056b3;
+}
+
+/* Card Description */
+.similar-products .card-text {
+  color: rgb(90, 89, 89);
+  font-size: 14px;
+}
